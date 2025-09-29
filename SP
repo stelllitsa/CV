@@ -1,0 +1,355 @@
+echo "# CV" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/stelllitsa/CV.git
+git push -u origin main
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stella Panayiotidou CV</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css"> -->
+<link rel="stylesheet" href="css/w3-custom.css">
+<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Inter'>
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> -->
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+  html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
+
+  .skill-tag {
+    margin: 2px 4px 2px 0; /* top right bottom left */
+    display: inline-block;
+  }
+
+  .no-dividers li {
+    border-bottom: none !important;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  p {
+    text-align: justify;
+  }
+</style>
+</head>
+<body class="w3-light-grey">
+
+<!-- Page Container -->
+<div class="w3-content w3-margin-top" style="max-width:1400px;">
+
+  <!-- The Grid -->
+  <div class="w3-row-padding">
+  
+    <!-- Left Column -->
+    <div class="w3-third">
+    
+      <div class="w3-white w3-text-grey w3-card-4">
+        <div class="w3-display-container">
+          <img src="assets/profile.jpg" style="width:100%" alt="Avatar">
+          <!-- <div class="w3-display-bottomleft w3-container w3-text-white">
+            <h2>Stella Panayiotidou</h2>
+          </div> -->
+        </div>
+        <div class="w3-container w3-text-navy">
+          <h1><b>Stella Panayiotidou</b></h1>
+        </div>
+        <div class="w3-container">
+          <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-navy"></i>PhD Candidate at University College Dublin</p>
+          <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-navy"></i>Dublin, Ireland</p>
+          <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-navy"></i>konmenel@gmail.com</p>
+          <p><i class="fa fa-comments fa-fw w3-margin-right w3-large w3-text-navy"></i>Greek (Native), English (Fluent)</p>
+          <!-- <p><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-navy"></i>1224435534</p> -->
+          <p>
+            <a href="https://github.com/konmenel" target="_blank" class="w3-hover-opacity">
+              <i class="fa-brands fa-github fa-fw w3-large w3-text-navy"></i>
+              GitHub
+            </a>
+            
+            <a href="https://www.linkedin.com/in/constantinos-menelaou-2993a820a" target="_blank" class="w3-hover-opacity">
+              <i class="fa-brands fa-linkedin fa-fw w3-large w3-text-navy"></i>
+              LinkedIn
+            </a>
+
+            <a href="https://www.researchgate.net/profile/Constantinos-Menelaou" target="_blank" class="w3-hover-opacity">
+              <i class="fa-brands fa-researchgate fa-fw w3-large w3-text-navy"></i>
+              Research Gate
+            </a>
+
+            <br><a href="https://scholar.google.com/citations?user=9TzRkI4AAAAJ" target="_blank" class="w3-hover-opacity">
+              <i class="fa-brands fa-google fa-fw w3-large w3-text-navy"></i>
+              Google Scholar
+            </a>
+
+            <a href="https://orcid.org/0000-0001-8281-809X" target="_blank" class="w3-hover-opacity">
+              <i class="fa-brands fa-orcid fa-fw w3-large w3-text-navy"></i>
+              ORCID
+            </a>
+          </p>
+          <a href="assets/CV.pdf" download class="w3-button w3-navy w3-round">
+            <i class="fa fa-download fa-fw w3-margin-right"></i>Download full CV
+          </a>
+          <hr>
+
+          <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-navy"></i>Short bio</b></p>
+          <p>
+            My name is Stella and I love engineering. I am definitely the one who wrote the code for this CV. I know everything this code stands for. 
+            However, I will do a favor to all engineers (because I love them), and seek a job in Neuropsychology.
+            Please hire me. I can bless your company with nice, non-repeated outfits, fill your fridge with my mealprep and Moster energy.
+            I can even enhance your company's TikTok account by getting you 20 followers. Thanks!
+          </p>
+          <hr>
+
+          <p class="w3-large"><b><i class="fa fa-code fa-fw w3-margin-right w3-text-navy"></i>Programming Skills</b></p>
+          <h6><b>Languages</b></h6>
+          <div class="w3-margin-bottom">
+            <span class="w3-tag w3-navy w3-round skill-tag">Python</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">C / C++</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">MATLAB</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Rust</span>
+          </div>
+          <h6><b>Parallel Programming</b></h6>
+          <div class="w3-margin-bottom">
+            <span class="w3-tag w3-navy w3-round skill-tag">OpenMP</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">CUDA</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">MPI</span>
+          </div>
+          <h6><b>Computational Fluid Dynamics Solvers</b></h6>
+          <div class="w3-margin-bottom">
+            <span class="w3-tag w3-navy w3-round skill-tag">OpenFOAM</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">DualSPHysics</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">SPHinXsys</span>
+          </div>
+          <h6><b>Operating Systems</b></h6>
+          <div class="w3-margin-bottom">
+            <span class="w3-tag w3-navy w3-round skill-tag">Windows</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Linux: Arch, Ubuntu</span>
+          </div>
+          <h6><b>Tools</b></h6>
+          <div class="w3-margin-bottom">
+            <span class="w3-tag w3-navy w3-round skill-tag">Bash</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Zsh</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">PowerShell</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Git</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Paraview</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Conda</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Mamba</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Cargo</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">HPC</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">SLURM</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">LaTeX</span>
+          </div>
+          <h6><b>Contributions</b></h6>
+          <div class="w3-margin-bottom">
+            <span class="w3-tag w3-navy w3-round skill-tag">Matplotlib</span>
+            <span class="w3-tag w3-navy w3-round skill-tag">Plotly</span>
+          </div>
+          <br>
+        </div>
+      </div><br>
+    <!-- End Left Column -->
+    </div>
+
+    <!-- Right Column -->
+    <div class="w3-twothird">
+
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-user-graduate fa-fw w3-margin-right w3-xxlarge w3-text-navy"></i>Academic Background</h2>
+        <div class="w3-container" style="align-items:center; display:flex;">
+          <!-- Logo -->
+          <div style="flex:0 0 75px;">
+            <img src="assets/UCD-logo.png" alt="UCD Logo" style="width:75px; height:auto;">
+          </div>
+          <!-- <img src="assets/UCD-logo.png" width="60" style="float:left"> -->
+
+          <!-- Item -->
+          <div style="flex:1; margin-left:25px;">
+            <h5 class="w3-opacity"><b>University College Dublin (UCD)</b></h5>
+            <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>2025 - <span class="w3-tag w3-navy w3-round">Current</h6>
+            <p>Research Assistant in School of Mechanical and Materials Engineering</p>
+            <p><b>Supervisors</b>: Prof. Vikram Pakrashi, Prof. Frederic Dias</p>
+          </div>
+        </div>
+        <hr>
+        <div class="w3-container" style="align-items:center; display:flex;">
+          <!-- Logo -->
+          <div style="flex:0 0 75px;">
+            <img src="assets/UCD-logo.png" alt="UCD Logo" style="width:75px; height:auto;">
+          </div>
+          <!-- <img src="assets/UCD-logo.png" width="60" style="float:left"> -->
+
+          <!-- Item -->
+          <div style="flex:1; margin-left:25px;">
+            <h5 class="w3-opacity"><b>University College Dublin (UCD)</b></h5>
+            <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>2021 - <span class="w3-tag w3-navy w3-round">Current</h6>
+            <p>Doctor of Philosophy in School of Mathematics and Statistics</p>
+            <p>Thesis: Coastal Boulder Dynamics Under Breaking Waves: Insights from Numerical Modelling</p>
+            <p><b>Supervisor</b>: Prof. Frederic Dias</p>
+          </div>
+        </div>
+        <hr>
+        <div class="w3-container" style="align-items:center; display:flex;">
+          <!-- Logo -->
+          <div style="flex:0 0 75px;">
+            <img src="assets/AUTH-logo.png" alt="AUTH Logo" style="width:75px; height:auto;">
+          </div>
+          <!-- <img src="assets/AUTH-logo.png" width="60" style="float:left"> -->
+
+          <!-- Item -->
+          <div style="flex:1; margin-left:25px;">
+            <h5 class="w3-opacity"><b>Aristotle University of Thessaloniki (AUTH)</b></h5>
+            <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>2015 – 2020</h6>
+            <p>Mechanical Engineering with integrated Masters</p>
+            <p><b>Specialisation</b>: Aerodynamics and Aircraft design, Aeronautics and Engines</p>
+            <!-- <p>Final grade: 7.89</p> -->
+            <p><b>Thesis</b>: Conceptual Design of a Waverider Aerial Vehicle Using Optimization Methods</p>
+            <p><b>Supervisor</b>: Prof. Kyros Yakinthos</p>
+          </div>
+        </div>
+        <br>
+      </div>
+
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-scroll fa-fw w3-margin-right w3-xxlarge w3-text-navy"></i>Publications</h2>
+        <div class="w4-container">
+          <ul class="w3-ul">
+            <li>
+              Constantinos Menelaou, Pierre-Michel Guilcher, Frédéric Dias,
+              Prediction of the displacement by waves of large rocks using smoothed-particle hydrodynamics (Submitted).
+            </li>
+            <li>
+              Constantinos Menelaou, Frédéric Dias,
+              Displacement and deposition of cliff-bottom rocks using Smoothed Particle Hydrodynamics (Draft).
+            </li>
+            <li>
+              Constantinos Menelaou, Frédéric Dias, 2024,
+              Wave breaking and transport of clifftop boulders, 18th International SPHERIC Workshop proceedings.
+            </li>
+            <li>
+              Chris Bliamis, Constantinos Menelaou, Kyros Yakinthos, 2023,
+              Implementation of various-fidelity methods for viscous effects modeling on the design of a waverider, Aerospace Science and Technology,
+              <a href="https://doi.org/10.1016/j.ast.2023.108141" target="_blank" class="w3-hover-opacity">DOI: 10.1016/j.ast.2023.108141</a>.
+            </li>
+          </ul>
+        </div>
+        <br>
+      </div>
+
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text-grey w3-padding-16"><i class="fa-solid fa-person-chalkboard fa-fw w3-margin-right w3-xxlarge w3-text-navy"></i>Conferences</h2>
+        <div class="w4-container">
+          <ul class="w3-ul">
+            <li>
+              2<sup>nd</sup> European Fluid Dynamics Conference, 2025, University College Dublin, Dublin, Ireland.
+            </li>
+            <li>
+              Multiphase, 2024, Duisburg, Germany.
+            </li>
+            <li>
+              18<sup>th</sup> International SPHERIC Workshop, 2024, Berlin, Germany.
+            </li>
+            <li>
+              3<sup>rd</sup> International Workshop on Waves, Storm Surges, and Coastal Hazards Incorporating the 17<sup>th</sup> International Waves Workshop,
+              2023, University of Notre Dame, Notre Dame, Indiana, United States of America.
+            </li>
+            <li>
+              National High-Performance Compute and Data Ecosystem Symposium (HiCoDES), 2022, Dublin, Ireland.
+            </li>
+            <li>
+              6<sup>th</sup> DualSPHysics Workshop, 2022, Universitat Politècnica de Catalunya, Barcelona, Spain.
+            </li>
+          </ul>
+        </div>
+        <br>
+      </div>
+
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-award fa-fw w3-margin-right w3-xxlarge w3-text-navy"></i>Certificates & Grants</h2>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>UCD Drone, Data Processing and Visualization Course</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>2022</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>MaREI PhD Funding</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>2021</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>CFD-FEA Course (A Hands-on Introduction to Engineering Simulations)</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>2021</h6>
+        </div>
+        <br>
+      </div>
+
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-navy"></i>Tutoring and Invigilation</h2>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Mathematics for Agriculture II Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2022 - Apr 2022</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Statistics with Python Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2022 - Apr 2022</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2023 - Apr 2023</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Mathematical Fluid Dynamics I Tutor (grading)</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2022 - Apr 2022</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2023 - Apr 2023</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2024 - Apr 2024</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Analytical Mechanics Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Sep 2022 - Dec 2022</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>PDEs in Financial Maths Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Sep 2022 - Dec 2022</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Sep 2023 - Dec 2023</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Sep 2024 - Nov 2024</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Foundations of Math for Computer Science I Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2023 - Apr 2023</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Numerical Algorithms Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Sep 2023 - Dec 2023</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Sep 2024 - Nov 2024</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>Linear Algebra for Engineers Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2024 - Apr 2024</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>High Performance Computing (ICHEC) Tutor</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Jan 2025 - Apr 2025</h6>
+        </div>
+        <div class="w3-container">
+          <h5 class="w3-opacity"><b>UCD Exam Invigilator</b></h5>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Dec 2023</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>May 2024</h6>
+          <h6 class="w3-text-navy"><i class="fa fa-calendar-days fa-fw w3-margin-right"></i>Dec 2024</h6>
+        </div>
+        <br>
+      </div>
+
+    <!-- End Right Column -->
+    </div>
+    
+  <!-- End Grid -->
+  </div>
+  
+  <!-- End Page Container -->
+</div>
+
+</body>
+</html>
